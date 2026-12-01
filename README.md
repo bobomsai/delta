@@ -2,7 +2,7 @@
 
 類 Doom 單人戰役第 1 關的獨立網頁版。不用下載、不用架伺服器，用瀏覽器直接打開即可遊玩。
 
-**公開遊玩網址：** https://bobomsai.github.io/delta-complex-campaign/
+**公開遊玩網址：** https://bobomsai.github.io/delta/
 
 本機預覽：用瀏覽器開啟 `index.html` 即可。
 
